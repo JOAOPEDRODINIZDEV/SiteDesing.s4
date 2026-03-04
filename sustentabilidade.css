@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.sustentabilidade {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== SEÇÃO SUSTENTABILIDADE ===== */
+
+.sustainability-section {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ===== LADO ESQUERDO ===== */
+
+.sustainability-left {
+    flex: 1;
+    background-color: #2f4a22;
+    color: #fff;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sustainability-left h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.sustainability-left h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.sustainability-left p {
+    font-size: 18px;
+    max-width: 350px;
+    line-height: 1.6;
+}
+
+/* ===== LADO DIREITO ===== */
+
+.sustainability-right {
+    flex: 1;
+    background-color: #d8cfc2;
+    padding: 80px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sustainability-right-item {
+    text-align: center;
+    max-width: 400px;
+    margin-bottom: 40px;
+}
+
+.sustainability-right h3 {
+    font-size: 20px;
+    margin: 20px 0 10px 0;
+}
+
+.sustainability-right p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+/* ===== RESPONSIVO ===== */
+
+@media (max-width: 768px) {
+
+    .sustentabilidade {
+        flex-direction: column;
+    }
+
+    .lado-esquerdo,
+    .lado-direito {
+        padding: 60px 30px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .lado-esquerdo p {
+        max-width: 100%;
+    }
+
+}
+
+/* ===== NAVBAR ===== */
+
+
+/* Logo */
+.logo img {
+    height: 50px;                  /* Defina apenas a altura para não achatar a imagem */
+    width: auto;                   /* Mantém a proporção correta */
+}
+
+/* Menu */
+
+nav {
+    margin: 0; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+
+nav ul li a {
+    text-decoration: none;
+    color: #2c3e50;                /* Um tom mais suave que o preto puro */
+    font-size: 13px;               /* Menus profissionais costumam ser discretos */
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    text-transform: uppercase;     /* Deixa todos em maiúsculo para um ar mais moderno */
+    transition: 0.3s;              /* Suaviza o hover */
+}
+
+nav ul li a:hover {
+    color: #4a6741;                /* Cor verde (puxando da sua marca) ao passar o mouse */
+    opacity: 1;
+}
+
+/* Carrinho */
+
+
+/* Carrinho */
+
+.cart img {
+    width: 22px;
+    height: auto;
+    cursor: pointer;
+}
+
+/* ===== IMAGENS SUSTENTABILIDADE ===== */
+
+.sustainability-icon,
+.sustainability-right-icon {
+    width: 180px;          /* tamanho da imagem */
+    height: 180px;
+    margin: 20px 0;
+}
+
+.sustainability-icon img,
+
+.sustainability-right-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;   /* mantém proporção sem cortar */
+    display: block;
+    margin-left: 100%;
+}
+
+/* Centralizar imagem do lado direito */
+
+.sustainability-right-icon {
+    display: flex;
+    justify-content: center;
+}
+
+/* Se quiser centralizar a da esquerda também */
+
+.sustainability-icon {
+    display: flex;
+    justify-content: center;
+}
+
+
+.sustainability-icon,
+.sustainability-right-icon {
+    display: flex;
+    justify-content: center;  /* centraliza horizontal */
+    align-items: center;      /* centraliza vertical */
+    margin: 20px 0;
+}
+
+.sustainability-left {
+    flex: 1;
+    background-color: #2f4a22;
+    color: #fff;
+    padding: 80px 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centraliza vertical */
+    align-items: center;     /* centraliza horizontal */
+}
+
+.sustainability-item {
+    text-align: center;  /* centraliza texto */
+    max-width: 400px;
+}

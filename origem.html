@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Origema - Design que Conecta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 5%;
+            background-color: #fff;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-placeholder {
+            width: 60px;
+            height: 60px;
+            border: 1px solid #ccc;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 8px;
+            text-align: center;
+            padding: 5px;
+        }
+
+        .logo-placeholder img {
+             width: 60px;
+            height: 60px;
+         
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #8b5e3c;
+        }
+
+        .cart-img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%; /* deixa redonda */
+}
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            background: url(Image2.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+        }
+
+        .hero-content {
+            color: #fff;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 300;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .hero-content h2 {
+            font-size: 42px;
+            font-weight: 300;
+            margin-bottom: 40px;
+        }
+
+        .btn-portfolio {
+            display: inline-block;
+            background-color: #fff;
+            color: #333;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 400;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .btn-portfolio:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav ul {
+                gap: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero-content h1 {
+                font-size: 32px;
+            }
+
+            .hero-content h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-placeholder">
+                
+            <img src="LOGOBOA.jpeg" alt="">
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="origem.html">Home</a></li>
+                <li><a href="proposito.html">Sobre Nós</a></li>
+                <li><a href="produtos.html">Portofólio</a></li>
+                <li><a href="">Serviços</a></li>
+                <li><a href="#"></a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+
+       <div class="cart-icon">
+    
+</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Design que<br>Conecta.</h1>
+            <h2>Produtos que<br>Inspiram</h2>
+            <a href="produtos.html" class="btn-portfolio">Conheça o Nosso Portfólio</a>
+        </div>
+    </section>
+
+</body>
+</html>
